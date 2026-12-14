@@ -5,3 +5,4 @@ data/*.db-journal
 uploads/*
 !uploads/.gitkeep
 *.log
+report.pdf
